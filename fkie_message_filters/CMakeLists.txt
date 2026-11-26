@@ -19,7 +19,7 @@
 #
 ############################################################################
 
-cmake_minimum_required(VERSION 3.13...3.28)
+cmake_minimum_required(VERSION 3.13...4.2)
 project(fkie_message_filters VERSION 3.4.0)
 set(FKIE_MF_ABI_VERSION 3)
 
@@ -146,7 +146,7 @@ if(DOXYGEN)
     add_custom_command(
         OUTPUT ${CMAKE_CURRENT_SOURCE_DIR}/doc/html/index.html
         COMMAND ${DOXYGEN}
-        COMMENT Generating Doxygen documentation
+        COMMENT "Generating Doxygen documentation"
         WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/doc
     )
 endif()
